@@ -1,0 +1,11 @@
+{
+  "Bienvenida": "¡Gracias por usar el conversor de monedas Alura! Has convertido 5.0 USD a CLP el 2025-08-18.",
+  "id": "cambio_1755510010572",
+  "fecha": "2025-08-18T05:40:10.569223900",
+  "estado": "exitoso",
+  "montoOriginal": 5.0,
+  "monedaOrigen": "USD",
+  "monedaDestino": "CLP",
+  "tasaCambio": 963.9947,
+  "resultado": 4819.9735
+}
